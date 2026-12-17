@@ -1,0 +1,6 @@
+{
+  "name": "ResusRoom — Emergency Medicine Escape Room",
+  "description": "An interactive clinical escape room for medical students where emergency diagnosis, ECG interpretation, and procedural decisions unlock physical bay mechanisms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
